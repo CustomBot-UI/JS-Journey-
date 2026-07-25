@@ -49,4 +49,4 @@ shoppingCart.forEach(i => {
     total += i.Price
 });
 
-console.log(total);
+console.log(total); // gives the same output as reduce method
