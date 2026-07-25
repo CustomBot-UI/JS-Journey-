@@ -34,6 +34,15 @@ Welcome to my JavaScript learning journey! This repository contains my practice 
 * Filter
 * Map
 
+### 05. DOM
+
+* DOM Manipulation
+* Events
+* Selecting Elements
+* Creating & Inserting Elements
+* Event Listeners
+* Basic examples in `05_DOM/`
+
 ---
 
 ##  Project Structure
@@ -62,9 +71,14 @@ JS-Journey/
 │   └── 04_IIFE.js
 │
 └── 04_Iterations/
-    ├── 01_Loops.js
-    ├── 02_filter.js
-    └── 03_maps.js
+│    ├── 01_Loops.js
+│    ├── 02_filter.js
+│    └── 03_maps.js
+│
+├── 05_DOM/
+│   ├── index.html
+│   ├── script.js
+│   └── style.css
 ```
 
 ##  Goals
