@@ -1,0 +1,25 @@
+/* *{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html , body{
+width: 100%;
+height: 100%;
+} */
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+#box {
+    background-color: blue;
+    color: white;
+    height: 50px;
+    width: 150px;
+}
+/* .heading {
+    background-color: yellow;
+    color: blue;
+} */
