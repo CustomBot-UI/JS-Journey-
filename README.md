@@ -1,8 +1,8 @@
-# JavaScript Journey 🚀
+# JavaScript Journey 
 
 Welcome to my JavaScript learning journey! This repository contains my practice code, notes, and examples as I learn JavaScript from the fundamentals to more advanced concepts.
 
-## 📚 Topics Covered
+##  Topics Covered
 
 ### 01. Basics
 
@@ -36,7 +36,7 @@ Welcome to my JavaScript learning journey! This repository contains my practice 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 JS-Journey/
@@ -67,7 +67,7 @@ JS-Journey/
     └── 03_maps.js
 ```
 
-## 🎯 Goals
+##  Goals
 
 * Build a strong foundation in JavaScript.
 * Understand core programming concepts.
@@ -75,23 +75,23 @@ JS-Journey/
 * Prepare for web development and frameworks like React.
 * Improve problem-solving and coding skills.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * JavaScript (ES6+)
 * Visual Studio Code
 * Node.js
 
-## 📈 Progress
+##  Progress
 
-✅ Basics Completed
+ Basics Completed
 
-✅ Arrays & Objects
+ Arrays & Objects
 
-✅ Functions & Scope
+ Functions & Scope
 
-✅ Loops, Filter & Map
+ Loops, Filter & Map
 
-🔄 More topics coming soon:
+ More topics coming soon:
 
 * Reduce
 * DOM Manipulation
@@ -102,10 +102,10 @@ JS-Journey/
 * OOP
 * Projects
 
-## 🤝 Contribution
+##  Contribution
 
 This repository is mainly for learning and practice. Suggestions and improvements are always welcome.
 
-## ⭐ Author
+##  Author
 
 Created by **Custom Bot** as part of my JavaScript learning journey.
