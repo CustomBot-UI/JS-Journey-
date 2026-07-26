@@ -64,7 +64,21 @@
     e.stopPropagation();
    });//capture go from ul to li to img, bubble go from img to li to ul//
    document.getElementById('google').addEventListener('click', function(e){console.log("google clicked");
-   e.defaultPrevented()
+   e.defaultPrevented();
+   e.stopPropagation();
    },false);
-   </script>
+   document.querySelector('#images').addEventListener('click',function(e){
+    console.log(e.target);
+    let removeIt = e.target.parentNode
+    if(e.target.tagName === 'IMG'){
+      console.log('id: ', e.target.id);
+      removeIt.remove();
+    }
+    //removeIt.parentNode.removeChild(removeIt);
+
+   },false);
+
+
+
+  </script>
 </html>
