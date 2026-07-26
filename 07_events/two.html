@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Custom Bot</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+   setTimeout(function(){alert('Hello!')}, 5000);
+   // will print hello after 5 seconds, but if we click stop button before 5 seconds, it will not print hello//
+   const sayHello = function(){alert('Hello!')}
+   setTimeout(sayHello, 5000);// another way to call function after 5 seconds//
+   const changeText = function(){document.querySelector('h1').innerHTML = 'Custom Bot';}
+    setTimeout(changeText, 5000);
+    const chanegeMe = clearTimeout(ChangeText, 5000); // will not change text after 5 seconds because we cleared the timeout//
+    document.querySelector('#stop').addEventListener('click', function(){clearTimeout(chanegeMe); alert('Timeout cleared!')}, false);
+
+
+
+</script>
+</html>
