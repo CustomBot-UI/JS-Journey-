@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <h1>Assignment</h1>
+    <button id="start">start</button>
+    <button id="stop">Stop</button>
+    
+</body>
+<script>
+   const sayDate = function(){
+   setInterval(function(){console.log('Hello!',Date.now())}, 5000);
+}
+   const intervalId = setInterval(sayDate,1000,"Hi CustomBot")
+
+   clearInterval(intervalId); // will stop the interval after 5 seconds//
+
+
+
+</script>
+</html>
