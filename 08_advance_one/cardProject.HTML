@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Card</title>
+</head>
+
+<body style="background-color: crimson; display:flex; justify-content:center; align-items:center; height:100vh;">
+
+    <div id="card"
+        style="background-color: rgba(220, 20, 60, 0.85);
+               padding:20px;
+               border-radius:10px;
+               text-align:center;
+               color:white;
+               width:250px;
+               box-shadow:0 0 10px rgba(0,0,0,0.3);">
+
+        <img id="avatar"
+             src=""
+             alt="Profile Picture"
+             width="200"
+             height="200"
+             style="background-color:black; border-radius:50%; object-fit:cover;">
+
+        <h2 id="name">Loading...</h2>
+
+        <p id="followers">Followers: 0</p>
+
+    </div>
+
+    <script>
+        // Get HTML elements
+        const avatar = document.getElementById("avatar");
+        const name = document.getElementById("name");
+        const followers = document.getElementById("followers");
+
+        // Create request
+        const xhr = new XMLHttpRequest();
+        const requestUrl = "https://api.github.com/users/CustomBot-UI";
+
+        xhr.open("GET", requestUrl);
+
+        xhr.onreadystatechange = function () {
+
+            if (xhr.readyState === 4 && xhr.status === 200) {
+
+                console.log("Ready State:", xhr.readyState);
+
+                const data = JSON.parse(this.responseText);
+
+                console.log(data);
+
+                // Update the card
+                avatar.src = data.avatar_url;
+                name.textContent = data.login;
+                followers.textContent = `Followers: ${data.followers}`;
+            }
+        };
+
+        xhr.send();
+    </script>
+
+</body>
+</html>
