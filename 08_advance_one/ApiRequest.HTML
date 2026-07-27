@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>API Request</title>
+    </head>
+    <body style="background-color: crimson;">
+        <!--<p>
+            01. UNSENT Client has been created. open() not called yet.
+            02. OPENED open() has been called.
+            03. HEADERS_RECEIVED send() has been called, and headers and status are
+            available.
+            04. LOADING Downloading; responseText holds partial data.
+            05. DONE The operation is complete.
+        </p>-->
+
+    </body>
+    <script>
+      const xhr = new XMLHttpRequest();
+      const requestUrl = 'https://api.github.com/users/CustomBot-UI';
+      xhr.open('GET', requestUrl);
+      xhr.onreadystatechange = function(){
+        if (xhr.readyState === 4){console.log('readyState:', xhr.readyState);
+        const data = JSON.parse(this.responseText) // convert string to object
+          console.log('responseText:', data);// string data type
+          console.log(data.followers);
+          console.log(data.avatar_url);
+        }
+        // console.log('readyState:', xhr.readyState); it will track the ready state // 2
+      }
+    //   console.log('readyState:', xhr.readyState); // 1
+      xhr.send()
+    </script>
+
+</html>
