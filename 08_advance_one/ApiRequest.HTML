@@ -1,12 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">    
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>API Request</title>
-    </head>
-    <body style="background-color: crimson;">
-        <!--<p>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Request</title>
+  </head>
+  <body
+    style="
+      background-color: crimson;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    "
+  >
+    <!--<p>
             01. UNSENT Client has been created. open() not called yet.
             02. OPENED open() has been called.
             03. HEADERS_RECEIVED send() has been called, and headers and status are
@@ -14,23 +22,47 @@
             04. LOADING Downloading; responseText holds partial data.
             05. DONE The operation is complete.
         </p>-->
-
-    </body>
-    <script>
-      const xhr = new XMLHttpRequest();
-      const requestUrl = 'https://api.github.com/users/CustomBot-UI';
-      xhr.open('GET', requestUrl);
-      xhr.onreadystatechange = function(){
-        if (xhr.readyState === 4){console.log('readyState:', xhr.readyState);
-        const data = JSON.parse(this.responseText) // convert string to object
-          console.log('responseText:', data);// string data type
-          console.log(data.followers);
-          console.log(data.avatar_url);
-        }
-        // console.log('readyState:', xhr.readyState); it will track the ready state // 2
+    <div
+      id="card"
+      ,
+      style="
+        background-color: rgba(220, 20, 60, 0.851);
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        color: white;
+        width: 250px;
+      "
+    >
+      <img
+        id="avatar"
+        src=""
+        alt="Profile Picture"
+        width="200px"
+        height="200px"
+        style="background-color: black"
+        ,border-radius:
+        50%;
+      />
+      <h2 id="name">Loading...</h2>
+      <p id="followers">Followers: 0</p>
+    </div>
+  </body>
+  <script>
+    const xhr = new XMLHttpRequest();
+    const requestUrl = "https://api.github.com/users/CustomBot-UI";
+    xhr.open("GET", requestUrl);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState === 4) {
+        console.log("readyState:", xhr.readyState);
+        const data = JSON.parse(this.responseText); // convert string to object
+        console.log("responseText:", data); // string data type
+        console.log(data.followers);
+        console.log(data.avatar_url);
       }
+      // console.log('readyState:', xhr.readyState); it will track the ready state // 2
+    };
     //   console.log('readyState:', xhr.readyState); // 1
-      xhr.send()
-    </script>
-
+    xhr.send();
+  </script>
 </html>
