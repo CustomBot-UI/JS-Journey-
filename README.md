@@ -115,6 +115,7 @@ JS-Journey/
 * Fetch API
 * OOP
 * Projects
+* advanced js
 
 ##  Contribution
 
