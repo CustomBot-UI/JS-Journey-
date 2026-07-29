@@ -1,126 +1,175 @@
-# JavaScript Journey 
+# JavaScript Journey
 
-Welcome to my JavaScript learning journey! This repository contains my practice code, notes, and examples as I learn JavaScript from the fundamentals to more advanced concepts.
+Welcome to my JavaScript learning journey. This repository contains my practice code, notes, mini projects, and experiments as I learn JavaScript from the fundamentals to advanced concepts.
 
-##  Topics Covered
+---
 
-### 01. Basics
+# Topics Covered
+
+## 01. JavaScript Basics
 
 * Introduction to JavaScript
-* Variables and Declarations
+* Variables (`var`, `let`, `const`)
 * Data Types
-* Type Conversion Operations
+* Type Conversion & Operations
 * Comparisons
-* Data Types Summary
+* Primitive vs Non-Primitive Data Types
 * Strings
-* Numbers and Math
-* Date and Time
+* Numbers & Math
+* Date & Time
 
-### 02. Core Concepts
+## 02. Arrays & Objects
 
 * Arrays
 * Objects
+* Array Methods
+* Object Methods
 
-### 03. Functions & Scope
+## 03. Functions & Scope
 
 * Functions
 * Scope
 * Arrow Functions
 * IIFE (Immediately Invoked Function Expressions)
 
-### 04. Iterations & Higher-Order Methods
+## 04. Iterations
 
 * Loops
 * Filter
 * Map
 
-### 05. DOM
+## 05. DOM Manipulation
 
-* DOM Manipulation
-* Events
 * Selecting Elements
 * Creating & Inserting Elements
+* Modifying Elements
 * Event Listeners
-* Basic examples in `05_DOM/`
+* DOM Practice
+
+## 06. Projects
+
+* Color Changer
+* BMI Calculator
+
+## 07. Events
+
+* Event Handling
+* Event Propagation
+* Event Delegation
+
+## 08. API Requests
+
+* XMLHttpRequest (XHR)
+* GitHub API
+* Dynamic GitHub Profile Card
+
+## 09. Classes & Object-Oriented Programming
+
+* ES6 Classes
+* Constructors
+* Getters & Setters
+* Object Properties
+* `bind()`
+
+## 10. Advanced JavaScript
+
+* Closures
 
 ---
 
-##  Project Structure
+# Project Structure
 
 ```text
 JS-Journey/
 │
 ├── 01_Basics/
-│   ├── 01_new.js
-│   ├── 02_DataTypes.js
-│   ├── 03_ConversionOperation.js
-│   ├── 04_Comparison.js
-│   ├── 05_DataTypes_Summary.js
-│   ├── 06_Strings.js
-│   ├── 07_Nums_and_Maths.js
-│   └── 08_Date_and_time.js
-│
 ├── 02_Basics/
-│   ├── 01_Arrays.js
-│   └── 02_Objects.js
-│
 ├── 03_Basics/
-│   ├── 01_Functions.js
-│   ├── 02_Scopes.js
-│   ├── 03_Arrows.js
-│   └── 04_IIFE.js
-│
-└── 04_Iterations/
-│    ├── 01_Loops.js
-│    ├── 02_filter.js
-│    └── 03_maps.js
-│
+├── 04_Iterations/
 ├── 05_DOM/
-│   ├── index.html
-│   ├── script.js
-│   └── style.css
+├── 06_Projects/
+│   ├── 1_ColorChanger/
+│   └── 2_BMI/
+├── 07_events/
+├── 08_advance_one/
+├── 09_Classes_and_oop/
+├── 10_fun_with_js/
+└── README.md
 ```
 
-##  Goals
+---
+
+# Learning Goals
 
 * Build a strong foundation in JavaScript.
 * Understand core programming concepts.
-* Learn modern JavaScript (ES6+).
-* Prepare for web development and frameworks like React.
-* Improve problem-solving and coding skills.
+* Master modern JavaScript (ES6+).
+* Learn DOM manipulation and browser APIs.
+* Develop real-world projects.
+* Improve problem-solving skills.
+* Prepare for frameworks such as React.
 
-##  Technologies Used
+---
+
+# Technologies Used
 
 * JavaScript (ES6+)
-* Visual Studio Code
+* HTML5
+* CSS3
 * Node.js
+* Visual Studio Code
+* Git & GitHub
 
-##  Progress
+---
 
- Basics Completed
+# Progress
 
- Arrays & Objects
+## Completed
 
- Functions & Scope
-
- Loops, Filter & Map
-
- More topics coming soon:
-
-* Reduce
+* JavaScript Fundamentals
+* Variables and Data Types
+* Arrays & Objects
+* Functions & Scope
+* Arrow Functions
+* IIFE
+* Loops
+* Filter
+* Map
 * DOM Manipulation
 * Events
-* Async JavaScript
+* Mini Projects
+* XMLHttpRequest (XHR)
+* GitHub API Requests
+* Dynamic GitHub Profile Card
+* ES6 Classes
+* Getters & Setters
+* Object Properties
+* Closures
+
+## Coming Next
+
+* Reduce
 * Promises
 * Fetch API
-* OOP
+* Async/Await
+* Error Handling
+* JSON
+* Local Storage
+* Modules
+* Prototypes
+* Call, Apply & Bind
 * Projects
-* advanced js
 
-##  Contribution
+---
 
-This repository is mainly for learning and practice. Suggestions and improvements are always welcome.
+# Repository Purpose
 
-##  Author
+This repository serves as a personal learning archive where I document my JavaScript journey by practicing concepts, building projects, and exploring modern JavaScript features. It reflects my progress as I continue to strengthen my web development skills.
 
-Created by **Custom Bot** as part of my JavaScript learning journey.
+---
+
+# Author
+
+**Custom Bot**
+
+AI Student | JavaScript Learner | Aspiring AI & Full-Stack Developer
