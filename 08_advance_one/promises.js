@@ -129,6 +129,3 @@ fetch('https://jsonplaceholder.typicode.com/users')  // we use then directly her
 })
 .then((data) => console.log(data))
 .catch((err) => console.log(err))
-
-
-// for fetch inner working: https://youtu.be/Rive84an6Lc?t=622
